@@ -234,12 +234,12 @@ mod tests {
     #[test]
     fn finds_the_nearest_color() {
         // The excluded color is black, and it is closer to dark colors than all the others.
-        let palette = [[250, 250, 250], [90, 80, 70], [0, 0, 0], [80, 90, 60]];
+        let palette: [[u8; 3]; 4] = [[250, 250, 250], [90, 80, 70], [0, 0, 0], [80, 90, 60]];
         let mut nearest = NearestColor::new(&palette, Some(2));
         for red in (0..=255).step_by(5) {
             for green in (0..=255).step_by(5) {
                 for blue in (0..=255).step_by(5) {
-                    let color = [red, green, blue];
+                    let color: [u8; 3] = [red, green, blue];
                     let distance = |i: usize| -> u32 {
                         let pairs = color.iter().zip(palette[i]);
                         pairs.map(|(a, b)| u32::from(a.abs_diff(b)).pow(2)).sum()
