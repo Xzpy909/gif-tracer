@@ -1,0 +1,15 @@
+gif-tracer
+Copyright 2026 xzpy
+
+https://github.com/Xzpy909/gif-tracer
+
+Licensed under either the MIT license (LICENSE-MIT) or the Apache License, Version 2.0
+(LICENSE-APACHE), at your option.
+
+The code is original and contains no third-party code. It uses these outside sources:
+
+- The GIF89a specification, CompuServe Incorporated, 31 July 1990.
+  https://www.w3.org/Graphics/GIF/spec-gif89a.txt
+  The Graphics Interchange Format(c) is the Copyright property of CompuServe Incorporated.
+  GIF(sm) is a Service Mark property of CompuServe Incorporated.
+- Floyd-Steinberg error diffusion, a published method, for dithering.
