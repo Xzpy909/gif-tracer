@@ -86,3 +86,4 @@ with ImageMagick as well, install it and run `cargo test -- --ignored`.
 ## License
 
 MIT or Apache 2.0, at your option. The code is original, and written from the GIF89a specification.
+The credits are in [NOTICE](NOTICE).
